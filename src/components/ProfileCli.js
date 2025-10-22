@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, TextInput, StyleSheet, Image, Button } from 'react-native'; // Asegurado que View esté importado
+import { View, Text, TextInput, StyleSheet, Image, Button } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 const ProfileScreen = ({ navigation }) => {
@@ -40,7 +40,7 @@ const ProfileScreen = ({ navigation }) => {
         <Button
           title="Guardar"
           onPress={() => navigation.goBack()}
-          color="#aca6a9ff"
+          color="#cbcbcbff"
         />
       </View>
     </SafeAreaView>
@@ -50,7 +50,7 @@ const ProfileScreen = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#402b3eff',
+    backgroundColor: '#ffffffff',
   },
   profileContainer: {
     flex: 1,
@@ -64,8 +64,8 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   input: {
-    backgroundColor: 'rgba(166, 115, 156, 1)',
-    color: 'rgba(152, 145, 145, 1)',
+    backgroundColor: 'rgba(211, 211, 211, 1)',
+    color: 'rgba(0, 0, 0, 1)',
     width: '80%',
     padding: 10,
     marginBottom: 10,

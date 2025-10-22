@@ -16,7 +16,7 @@ const Category = ({ name, icon, onPress }) => {
 const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
-    marginHorizontal: 8, // Reducido para menos separación
+    marginHorizontal: 10, 
     paddingVertical: 1,
   },
   iconContainer: {
